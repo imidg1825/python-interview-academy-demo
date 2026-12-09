@@ -71,3 +71,9 @@ unmodified from the `pyodide` npm package.
 - Orbitron — SIL Open Font License 1.1
 
 Codicon font files bundled with Monaco Editor are covered by the Monaco MIT license above.
+
+## License files in this repository
+- `licenses/MPL-2.0.txt` — Pyodide / MPL-2.0 (upstream Pyodide 0.27.8)
+- `licenses/monaco-editor-MIT.txt` — Monaco Editor
+- `licenses/three-MIT.txt` — three.js
+
