@@ -1,0 +1,31 @@
+{
+  "package": "pyodide",
+  "version": "0.27.8",
+  "files": [
+    {
+      "name": "pyodide.mjs",
+      "bytes": 13931
+    },
+    {
+      "name": "pyodide.asm.js",
+      "bytes": 1255688
+    },
+    {
+      "name": "pyodide.asm.wasm",
+      "bytes": 10105545
+    },
+    {
+      "name": "python_stdlib.zip",
+      "bytes": 2360738
+    },
+    {
+      "name": "pyodide-lock.json",
+      "bytes": 129150
+    },
+    {
+      "name": "package.json",
+      "bytes": 3267
+    }
+  ],
+  "sourcedFrom": "node_modules/pyodide"
+}
