@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — Python Interview Academy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Orbitron:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./legal.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="top">
+        <div class="brand">
+          <img src="./assets/pai.png" alt="Pai" width="56" height="56" />
+          <div>
+            <div class="brand-title">Python Interview Academy</div>
+            <div class="brand-sub">Demo · Privacy Policy</div>
+          </div>
+        </div>
+        <nav class="nav" aria-label="Document links">
+          <a href="./">Demo</a>
+          <a href="./terms.html">Terms</a>
+          <span class="lang" role="group" aria-label="Language">
+            <button type="button" data-lang="ru" class="is-active">RU</button>
+            <button type="button" data-lang="en">EN</button>
+          </span>
+        </nav>
+      </header>
+
+      <main class="card">
+        <section data-panel="ru">
+          <h1>Политика конфиденциальности</h1>
+          <p class="meta">Демоверсия Python Interview Academy · обновлено: 9 декабря 2026 · контакт: <a href="mailto:imidg18251972@gmail.com">imidg18251972@gmail.com</a></p>
+
+          <div class="note">
+            Этот документ описывает <strong>фактическое</strong> поведение публичной демоверсии.
+            Возможности, которые ещё не подключены в продакшене, помечены отдельно как планируемые.
+          </div>
+
+          <h2>1. О сервисе</h2>
+          <p>
+            Публичная демоверсия доступна на GitHub Pages и позволяет пройти знакомство с Академией без регистрации.
+            Исходный код продукта закрыт; этот сайт публикует только демонстрационную сборку.
+          </p>
+
+          <h2>2. Какие данные обрабатываются сейчас</h2>
+          <ul>
+            <li><strong>Имя или псевдоним</strong> — вы вводите его при знакомстве с виртуальным наставником Паем. Оно сохраняется в памяти браузера (<code>localStorage</code>) и показывается в интерфейсе демоверсии.</li>
+            <li><strong>Локальный идентификатор ученика (UUID)</strong> — создаётся и хранится в браузере вместе с профилем. Он нужен для локальной идентичности и (при включённом Notify) для однократного уведомления владельца. UUID не показывается как отдельный идентификатор в обычном UI.</li>
+            <li><strong>Прогресс обучения</strong> — статусы уроков, награды/медали, черновики кода, связанные с уроком данные чата/подсказок хранятся локально в браузере.</li>
+            <li><strong>Технические данные запроса</strong> — при обращении к страницам GitHub Pages стандартные серверные логи платформы могут включать IP и User-Agent вне контроля владельца Академии.</li>
+          </ul>
+
+          <h2>3. Уведомление владельца о начале обучения</h2>
+          <p>
+            На экране знакомства указано, что имя или псевдоним может быть передан владельцу, чтобы сообщить о старте обучения в демоверсии.
+            Клиентская часть может отправить на сервер уведомлений пару <code>learnerId</code> + <code>displayName</code> (без паролей и без адреса почты ученика).
+          </p>
+          <p>
+            <strong>Сейчас:</strong> публичная демосборка по умолчанию работает без обязательного подключённого Notify API; если URL уведомлений не задан, сетевой запрос не выполняется, обучение продолжается.
+          </p>
+          <p>
+            <strong>Планируется:</strong> отдельный серверный сервис уведомлений владельца (вне GitHub Pages) с записью факта уведомления в локальной SQLite-базе сервиса (идентификатор ученика, отображаемое имя, статус отправки) для дедупликации и ограничения частоты.
+          </p>
+
+          <h2>4. Gmail API</h2>
+          <p>
+            <strong>Планируемое использование:</strong> Gmail API с минимальным правом <code>gmail.send</code> — только чтобы отправить служебное письмо-уведомление
+            <em>от имени почтового ящика владельца на адрес владельца</em> о старте демообучения.
+          </p>
+          <ul>
+            <li>Приложение <strong>не запрашивает</strong> и <strong>не получает доступ</strong> к почтовым ящикам учеников.</li>
+            <li>Приложение <strong>не читает</strong>, не изменяет и не удаляет письма учеников.</li>
+            <li>Ученик <strong>не обязан</strong> предоставлять свой Gmail для прохождения демоверсии.</li>
+          </ul>
+
+          <h2>5. Хранение и удаление</h2>
+          <ul>
+            <li><strong>В браузере:</strong> данные демоверсии живут в <code>localStorage</code> вашего устройства/профиля браузера.</li>
+            <li><strong>Сброс прогресса обучения</strong> в приложении удаляет локальные ключи прогресса/наград/черновиков/связанного чата урока, но <strong>сохраняет</strong> имя/псевдоним и локальный идентификатор.</li>
+            <li><strong>Полное удаление локальных данных демо</strong> — через очистку данных сайта в настройках браузера (или удаление соответствующих ключей хранилища).</li>
+            <li><strong>На сервере уведомлений (планируется):</strong> хранятся только сведения, нужные для дедупликации и доставки уведомления владельцу. Отдельного личного кабинета ученика нет. Срок хранения на сервере уведомлений отдельно не нормирован продуктом; при запросе владелец может удалить записи вручную — напишите на контакт ниже.</li>
+          </ul>
+
+          <h2>6. Что мы не собираем в демоверсии</h2>
+          <ul>
+            <li>Регистрацию аккаунта и пароли ученика</li>
+            <li>Адрес электронной почты ученика</li>
+            <li>Платёжные данные</li>
+            <li>Доступ к содержимому почты ученика</li>
+          </ul>
+
+          <h2>7. Сторонние сервисы</h2>
+          <p>
+            Демоверсия загружается с GitHub Pages. Шрифты могут подгружаться с Google Fonts.
+            Выполнение Python в браузере использует локально поставляемый runtime (Pyodide) в составе демосборки.
+            Сторонние лицензии компонентов: см. <a href="./THIRD_PARTY_NOTICES.md">THIRD_PARTY_NOTICES.md</a>.
+          </p>
+
+          <h2>8. Контакт</h2>
+          <p>
+            Владелец: Иван Мазницин<br />
+            Email: <a href="mailto:imidg18251972@gmail.com">imidg18251972@gmail.com</a><br />
+            Telegram: <a href="https://t.me/Ivan_Maznitsin">@Ivan_Maznitsin</a>
+          </p>
+        </section>
+
+        <section data-panel="en" hidden>
+          <h1>Privacy Policy</h1>
+          <p class="meta">Python Interview Academy demo · updated: 9 December 2026 · contact: <a href="mailto:imidg18251972@gmail.com">imidg18251972@gmail.com</a></p>
+
+          <div class="note">
+            This document describes the <strong>actual</strong> behaviour of the public demo.
+            Capabilities that are not yet production-connected are marked as planned.
+          </div>
+
+          <h2>1. About the service</h2>
+          <p>
+            The public demo runs on GitHub Pages and lets learners try the Academy without registration.
+            Product source code is private; this site publishes only the verified demo build.
+          </p>
+
+          <h2>2. Data processed now</h2>
+          <ul>
+            <li><strong>Name or nickname</strong> — entered during welcome with the virtual mentor Pai. Stored in browser <code>localStorage</code> and shown in the demo UI.</li>
+            <li><strong>Local learner ID (UUID)</strong> — created and stored in the browser with the profile. Used for local identity and (when Notify is enabled) for one owner notification per learner. The UUID is not shown as a separate ID in the normal UI.</li>
+            <li><strong>Learning progress</strong> — lesson status, medals/rewards, code drafts, and related lesson tutor/hint data are stored locally in the browser.</li>
+            <li><strong>Request metadata</strong> — GitHub Pages platform logs may include IP and User-Agent outside the Academy owner’s direct control.</li>
+          </ul>
+
+          <h2>3. Owner notification about training start</h2>
+          <p>
+            The welcome screen states that the name or nickname may be shared with the application owner to signal that demo training started.
+            The client may POST <code>learnerId</code> + <code>displayName</code> to a notify endpoint (no password and no learner email address).
+          </p>
+          <p>
+            <strong>Current:</strong> the public demo build does not require a connected Notify API; if the notify URL is empty, no network call is made and learning continues.
+          </p>
+          <p>
+            <strong>Planned:</strong> a separate owner-notify service (outside GitHub Pages) may store notification rows in its local SQLite database (learner id, display name, send status) for deduplication and rate limits.
+          </p>
+
+          <h2>4. Gmail API</h2>
+          <p>
+            <strong>Planned use:</strong> Gmail API with the minimal <code>gmail.send</code> scope — only to send an operational notification email
+            <em>from the owner’s mailbox to the owner’s address</em> when demo training starts.
+          </p>
+          <ul>
+            <li>The app does <strong>not</strong> request or obtain access to learners’ mailboxes.</li>
+            <li>The app does <strong>not</strong> read, modify, or delete learners’ email.</li>
+            <li>Learners are <strong>not</strong> required to provide a Gmail account to use the demo.</li>
+          </ul>
+
+          <h2>5. Storage and deletion</h2>
+          <ul>
+            <li><strong>In the browser:</strong> demo data lives in your browser profile’s <code>localStorage</code>.</li>
+            <li><strong>Reset learning progress</strong> removes local progress/rewards/drafts/related lesson chat keys, but <strong>keeps</strong> the name/nickname and local learner id.</li>
+            <li><strong>Full local deletion</strong> — clear site data in browser settings (or remove the relevant storage keys).</li>
+            <li><strong>On the notify server (planned):</strong> only data needed for dedup/delivery to the owner. There is no learner account cabinet. No fixed retention period is productized; the owner can delete server rows on request via the contact below.</li>
+          </ul>
+
+          <h2>6. What the demo does not collect</h2>
+          <ul>
+            <li>Learner account registration and passwords</li>
+            <li>Learner email addresses</li>
+            <li>Payment data</li>
+            <li>Access to learner mailbox contents</li>
+          </ul>
+
+          <h2>7. Third parties</h2>
+          <p>
+            The demo is hosted on GitHub Pages. Fonts may load from Google Fonts.
+            In-browser Python uses the bundled Pyodide runtime.
+            Third-party notices: <a href="./THIRD_PARTY_NOTICES.md">THIRD_PARTY_NOTICES.md</a>.
+          </p>
+
+          <h2>8. Contact</h2>
+          <p>
+            Owner: Ivan Maznitsin<br />
+            Email: <a href="mailto:imidg18251972@gmail.com">imidg18251972@gmail.com</a><br />
+            Telegram: <a href="https://t.me/Ivan_Maznitsin">@Ivan_Maznitsin</a>
+          </p>
+        </section>
+
+        <p class="footer">
+          <a href="./terms.html">Terms of Service</a> ·
+          <a href="./">Back to demo</a>
+        </p>
+      </main>
+    </div>
+    <script>
+      const buttons = document.querySelectorAll('.lang button')
+      const panels = document.querySelectorAll('[data-panel]')
+      function setLang(lang) {
+        document.documentElement.lang = lang
+        panels.forEach((p) => { p.hidden = p.getAttribute('data-panel') !== lang })
+        buttons.forEach((b) => b.classList.toggle('is-active', b.getAttribute('data-lang') === lang))
+        try { localStorage.setItem('pia.legal.lang', lang) } catch {}
+      }
+      buttons.forEach((b) => b.addEventListener('click', () => setLang(b.getAttribute('data-lang'))))
+      let initial = 'ru'
+      try { initial = localStorage.getItem('pia.legal.lang') || initial } catch {}
+      if (initial !== 'ru' && initial !== 'en') initial = 'ru'
+      setLang(initial)
+    </script>
+  </body>
+</html>

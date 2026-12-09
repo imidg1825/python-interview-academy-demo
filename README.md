@@ -13,6 +13,12 @@
   <a href="https://imidg1825.github.io/python-interview-academy-demo/"><strong>🚀 Попробовать бесплатно</strong></a>
 </p>
 
+<p align="center">
+  <a href="https://imidg1825.github.io/python-interview-academy-demo/privacy.html">Политика конфиденциальности</a>
+  ·
+  <a href="https://imidg1825.github.io/python-interview-academy-demo/terms.html">Условия использования</a>
+</p>
+
 ---
 
 ## О продукте
@@ -105,9 +111,15 @@
 
 ---
 
+## Правовая информация
+
+- [Политика конфиденциальности / Privacy Policy](https://imidg1825.github.io/python-interview-academy-demo/privacy.html)
+- [Условия использования / Terms of Service](https://imidg1825.github.io/python-interview-academy-demo/terms.html)
+
 ## Автор
 
 **Иван Мазницин**  
+Email: [imidg18251972@gmail.com](mailto:imidg18251972@gmail.com)  
 Telegram: [@Ivan_Maznitsin](https://t.me/Ivan_Maznitsin)
 
 ---
