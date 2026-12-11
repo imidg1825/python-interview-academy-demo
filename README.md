@@ -1,4 +1,7 @@
-﻿# Python Interview AI Academy
+﻿<h1 align="center">
+  <img src="assets/piaa-emblem.png" alt="Фирменный знак Python Interview AI Academy (PIAA)" width="140" align="absmiddle" />
+  Python Interview AI Academy (PIAA)
+</h1>
 
 <p align="center">
   <img src="assets/pai.png" alt="Пай — виртуальный наставник Python Interview AI Academy" width="220" />
